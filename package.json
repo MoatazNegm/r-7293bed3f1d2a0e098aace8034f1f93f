@@ -1,0 +1,1 @@
+{ "name": "small-cut", "private": true, "type": "module", "scripts": { "test": "node --test" } }
